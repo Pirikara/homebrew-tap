@@ -1,26 +1,26 @@
 class Ravel < Formula
   desc "Generate evidence-backed SBOMs from projects and container images"
   homepage "https://github.com/Pirikara/Ravel"
-  version "0.3.36"
+  version "0.3.37"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Pirikara/Ravel/releases/download/v0.3.36/ravel_v0.3.36_darwin_arm64.tar.gz"
-      sha256 "c49ecfe98415da540909ffd9499864f655772e62eb260779ac8735c69ec1964f"
+      url "https://github.com/Pirikara/Ravel/releases/download/v0.3.37/ravel_v0.3.37_darwin_arm64.tar.gz"
+      sha256 "cf303e9949d3ba97c18c794d8f9093d82a918cb6e031ae5ce7e37d7fed3ab570"
     else
-      url "https://github.com/Pirikara/Ravel/releases/download/v0.3.36/ravel_v0.3.36_darwin_amd64.tar.gz"
-      sha256 "68b22f31f123dce75f6496e10c1401fe4a991ebf6656c9d2a014c082d2262325"
+      url "https://github.com/Pirikara/Ravel/releases/download/v0.3.37/ravel_v0.3.37_darwin_amd64.tar.gz"
+      sha256 "029c6ce03566a9dd55fe882bf0d3a59b2e07d7f8cf984b9393d5762baf5d6d61"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Pirikara/Ravel/releases/download/v0.3.36/ravel_v0.3.36_linux_arm64.tar.gz"
-      sha256 "ceb7d8b8b6bf80f909b61939f54c54bdac81320ff3564168e311c7906b3f28b3"
+      url "https://github.com/Pirikara/Ravel/releases/download/v0.3.37/ravel_v0.3.37_linux_arm64.tar.gz"
+      sha256 "663c37e0946a8e145ee2a6b1aa9e89855d5994dd883d46711b28fab6a1e7fb7b"
     else
-      url "https://github.com/Pirikara/Ravel/releases/download/v0.3.36/ravel_v0.3.36_linux_amd64.tar.gz"
-      sha256 "dc603ad4974a4e0e94b24882b0fb838346c3d78e30cada694f3c42ba6e2a5907"
+      url "https://github.com/Pirikara/Ravel/releases/download/v0.3.37/ravel_v0.3.37_linux_amd64.tar.gz"
+      sha256 "d5a8c461f7acd6609bfe457dc55b00152d904cb9bbd1a9fb81dd1a4926d0c522"
     end
   end
 
